@@ -24,7 +24,11 @@ const usersData = [{
 },{
     "name":"Deejennn",
     "!uppiesgasm":60,
-    "!relax":60
+    "!relax":60,
+    "!lights":60
+},{
+    "name":"Dunkaru_",
+    "!uppiesgasm":60
 },{
     "name":"EphemerisFM",
     "!relax":60,
@@ -54,7 +58,11 @@ const usersData = [{
     "!ugasm":0,
     "!robert (plus !robhelp !robshit !roblight)":30,
     "!bingo":60,
-    "!banana":60
+    "!banana":60,
+    "!brahng":60
+},{
+    "name":"kortrah",
+    "!relax":60
 },{
     "name":"larryDave_id",
     "!relax":60,
@@ -89,6 +97,9 @@ const usersData = [{
     "name":"pound_n",
     "!chomp":60
 },{
+    "name":"Qualentin",
+    "!relax":60
+},{
     "name":"RandomVoiceGuy",
     "!bingo":60,
     "!uppiesgasm":60,
@@ -100,7 +111,8 @@ const usersData = [{
 },{
     "name":"RoboSideCar",
     "!bingo":60,
-    "!banana":60
+    "!banana":60,
+    "!brahng":60
 },{
     "name":"SutekhPrime",
     "!relax":60,
@@ -136,7 +148,8 @@ const subscribersData = [{
 },{
     "months":12,
     "!threshold":60,
-    "!wow":60
+    "!wow":60,
+    "!otherrobo":120
 }];
 
 const rolesData = [{
