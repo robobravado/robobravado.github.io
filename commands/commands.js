@@ -30,13 +30,17 @@ const usersData = [{
     "name":"Dunkaru_",
     "!uppiesgasm":60
 },{
+    "name":"Dreedede",
+    "!relax":60
+},{
     "name":"EphemerisFM",
     "!relax":60,
     "!uppiesgasm":60,
     "!bingo":60,
     "!chomp":60,
     "!robert (plus !robhelp !robshit !roblight)":30,
-    "!lights":60
+    "!lights":60,
+    "!pants":60
 },{
     "name":"grapenuts",
     "!relax":60,
@@ -47,7 +51,11 @@ const usersData = [{
     "name":"HyperStipherX",
     "!relax":60,
     "!bingo":60,
-    "!chomp":60
+    "!chomp":60,
+    "!imin ($25)":60,
+    "!keyboard ($25)":60,
+    "!thumbs ($25)":60,
+    "!arm ($50)":60
 },{
     "name":"Imperial_Sun",
     "!robert (plus !robhelp !robshit !roblight)":30
@@ -66,7 +74,10 @@ const usersData = [{
 },{
     "name":"larryDave_id",
     "!relax":60,
-    "!robert (plus !robhelp !robshit !roblight)":30
+    "!robert (plus !robhelp !robshit !roblight)":30,
+    "!banana":60,
+    "!imin ($25)":60,
+    "!keyboard ($25)":60
 },{
     "name":"Luthimir",
     "!relax":60,
@@ -83,6 +94,9 @@ const usersData = [{
 },{
     "name":"monkeylawngnome",
     "!relax":60
+},{
+    "name":"NotaRobocop",
+    "!imin ($25)":60
 },{
     "name":"osfish",
     "!relax":60,
@@ -107,12 +121,16 @@ const usersData = [{
 },{
     "name":"RemainNick",
     "!bingo":60,
-    "!robert (plus !robhelp !robshit !roblight)":30
+    "!robert (plus !robhelp !robshit !roblight)":30,
+    "!thumbs ($25)":60
 },{
     "name":"RoboSideCar",
     "!bingo":60,
     "!banana":60,
     "!brahng":60
+},{
+    "name":"SammyBlitz",
+    "!arm ($50)":60
 },{
     "name":"SutekhPrime",
     "!relax":60,
@@ -133,7 +151,8 @@ const usersData = [{
     "!bingo":60,
     "!robert (plus !robhelp !robshit !roblight)":30,
     "!chomp":60,
-    "!arm ($50)":60
+    "!arm ($50)":60,
+    "!brahng":60
 }];
 
 const subscribersData = [{
